@@ -1,0 +1,1 @@
+Coloca aqui el controlador Wi-Fi (carpeta con .inf/.sys/.cat, o el instalador .exe).
